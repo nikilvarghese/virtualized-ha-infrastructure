@@ -1,0 +1,10 @@
+*.log
+*.iso
+*.vmdk
+*.vmem
+*.vmsd
+*.vmsn
+*.vmss
+*.nvram
+.DS_Store
+Thumbs.db
